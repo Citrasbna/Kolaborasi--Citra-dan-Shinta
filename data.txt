@@ -1,4 +1,4 @@
 Daftar kontribusi: 
- - [ ] Anggota 1 menambahkan satu baris teks di sini. 
+ - [Hai aku Shinta Aulia Priyatna, ini kontribusi aku ya ^^] Anggota 1 menambahkan satu baris teks di sini. 
 - [Halo aku Citra Sya'bani Agustin biasa dipanggil Citra, ini aku sudah berkolaborasi] Anggota 2 menambahkan satu baris teks di 
 sini. 
